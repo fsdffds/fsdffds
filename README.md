@@ -16,4 +16,4 @@ React와 TypeScript를 활용한 웹 서비스 개발에 관심이 있는 프론
 ![node](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
 
 ## 📫 Contact
-![g](https://img.shields.io/badge/kbm1002136@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)
+![Naver](https://img.shields.io/badge/qhals_01@naver.com-03C75A?style=for-the-badge&logo=naver&logoColor=white)
